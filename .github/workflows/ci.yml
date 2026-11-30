@@ -181,9 +181,10 @@ jobs:
           # pip vendors its own msgpack (GHSA-6v7p-g79w-8964); the app never
           # imports pip's vendored copy (site-packages are patched), so
           # exclude it from the scan.
-          # pip's vendored msgpack is security-only (upgraded at runtime); update
-          # the pythonX.Y path if the Docker base image changes.
-          skip-dirs: /usr/local/lib/python3.12/site-packages/pip/_vendor
+          # pip's vendored msgpack is security-only (upgraded at runtime).
+          # Use a version-agnostic glob so the exclusion does not silently
+          # stop matching when the Docker base image's Python version changes.
+          skip-dirs: '**/site-packages/pip/_vendor/**'
 
   typecheck:
     timeout-minutes: 15
@@ -200,7 +201,9 @@ jobs:
           pip install -r requirements.txt
           pip install mypy==2.3.1
       - name: Type check with mypy
-        run: mypy . --ignore-missing-imports
+        # Scope to first-party code; notebooks, scripts and vendored helpers
+        # are not part of the typed package surface.
+        run: mypy src app.py api.py api_pkg classify.py --ignore-missing-imports
 
   schemathesis-fuzz:
     name: Contract fuzzing (Schemathesis)
