@@ -761,7 +761,6 @@ Production deployment is achieved via containerized Docker environments hosting 
 | [`.github/workflows/readme-lint.yml`](.github/workflows/readme-lint.yml) | `.yml` | 24 | 615 | GitHub Actions CI/CD automation workflow |
 | [`.github/workflows/release.yml`](.github/workflows/release.yml) | `.yml` | 18 | 696 | GitHub Actions CI/CD automation workflow |
 | [`.github/workflows/sbom.yml`](.github/workflows/sbom.yml) | `.yml` | 32 | 1026 | GitHub Actions CI/CD automation workflow |
-| [`.github/workflows/secret-scan.yml`](.github/workflows/secret-scan.yml) | `.yml` | 39 | 1331 | GitHub Actions CI/CD automation workflow |
 | [`.github/workflows/security-audit.yml`](.github/workflows/security-audit.yml) | `.yml` | 35 | 1105 | GitHub Actions CI/CD automation workflow |
 | [`.github/workflows/stale.yml`](.github/workflows/stale.yml) | `.yml` | 28 | 1074 | GitHub Actions CI/CD automation workflow |
 | [`.gitignore`](.gitignore) | `no-ext` | 118 | 2071 | Configuration or static asset |
