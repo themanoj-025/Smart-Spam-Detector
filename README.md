@@ -1,5 +1,12 @@
 # Smart Spam Detector
 
+<p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="Smart Spam Detector launch video preview" width="100%" />
+  </a>
+</p>
+
+
 [![CI](https://github.com/themanoj-025/Smart-Spam-Detector/actions/workflows/ci.yml/badge.svg)](https://github.com/themanoj-025/Smart-Spam-Detector/actions)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688.svg)](https://fastapi.tiangolo.com)
