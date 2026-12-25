@@ -1,3 +1,0 @@
-Smart Spam Detector: A production-grade email classification platform combining 6 machine learning models, a stacking ensemble, SHAP explainability, embedded phishing URL 
-
-https://github.com/themanoj-025/Smart-Spam-Detector
