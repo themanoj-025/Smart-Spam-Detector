@@ -1,77 +1,79 @@
 aiohappyeyeballs==2.7.1
     # via aiohttp
-aiohttp==3.14.3
+aiohttp==3.14.5
     # via mlflow
 aiosignal==1.4.0
     # via aiohttp
-alembic==1.20.0
+alembic==1.20.1
     # via mlflow
-altair==6.3.0
+altair==6.4.0
     # via streamlit
-annotated-doc==0.0.5
+annotated-doc==0.0.7
     # via fastapi
-annotated-types==0.8.0
+annotated-types==0.9.0
     # via pydantic
-anyio==4.15.1
+anyio==4.17.0
     # via
+    #   fastapi
     #   httpx
     #   mlflow-skinny
     #   starlette
     #   streamlit
-asgiref==3.12.1
+asgiref==3.14.0
     # via opentelemetry-instrumentation-asgi
 attrs==26.1.0
     # via
     #   aiohttp
     #   jsonschema
     #   referencing
-beautifulsoup4==4.12.0
+beautifulsoup4==4.15.0
     # via -r requirements.txt
 blinker==1.9.0
     # via flask
-cachetools==7.2.0
+cachetools==8.0.5
     # via
     #   mlflow-skinny
     #   mlflow-tracing
-certifi==2026.7.22
+certifi==2026.11.20
     # via
+    #   databricks-sdk
     #   httpcore
     #   httpx
     #   requests
 cffi==2.1.1
     # via cryptography
-charset-normalizer==3.5.1
+charset-normalizer==3.5.3
     # via requests
-click==8.5.0
+click==8.5.1
     # via
     #   flask
     #   mlflow-skinny
     #   streamlit
     #   uvicorn
-cloudpickle==3.1.2
+cloudpickle==3.1.3
     # via
     #   joblib
     #   mlflow-skinny
     #   shap
-contourpy==1.3.3
+contourpy==1.4.0
     # via matplotlib
-cryptography==50.0.1
+cryptography==51.0.1
     # via
     #   google-auth
     #   mlflow
 cycler==0.12.1
     # via matplotlib
-databricks-sdk==0.140.0
+databricks-sdk==0.180.0
     # via
     #   mlflow-skinny
     #   mlflow-tracing
-deprecated==1.3.1
+deprecated==3.0.1
     # via limits
 docker==7.2.0
     # via mlflow
 et-xmlfile==2.0.0
     # via openpyxl
-fastapi==0.162.0
+fastapi==0.170.8
     # via
     #   -r requirements.txt
     #   mlflow-skinny
@@ -79,9 +81,9 @@ flask==3.1.3
     # via
     #   flask-cors
     #   mlflow
-flask-cors==6.0.5
+flask-cors==6.1.0
     # via mlflow
-fonttools==4.65.0
+fonttools==4.69.1
     # via matplotlib
 frozenlist==1.8.0
     # via
@@ -89,23 +91,21 @@ frozenlist==1.8.0
     #   aiosignal
 gitdb==4.0.12
     # via gitpython
-gitpython==3.1.62
+gitpython==3.2.1
     # via mlflow-skinny
-google-auth==2.58.0
+google-auth==2.63.7
     # via databricks-sdk
-googleapis-common-protos==1.75.3
+googleapis-common-protos==1.76.0
     # via opentelemetry-exporter-otlp-proto-grpc
-graphene==3.4.3
+graphene==3.4
     # via mlflow
-graphql-core==3.2.12
+graphql-core==3.2.15
     # via
     #   graphene
     #   graphql-relay
 graphql-relay==3.2.0
     # via graphene
-greenlet==3.5.6
-    # via sqlalchemy
-grpcio==1.84.0
+grpcio==1.86.1
     # via opentelemetry-exporter-otlp-proto-grpc
 gunicorn==27.0.1
     # via mlflow
@@ -115,11 +115,11 @@ h11==0.16.0
     #   uvicorn
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via -r requirements.txt
-huey==3.4.0
+huey==3.6.0
     # via mlflow
-idna==3.20
+idna==3.22
     # via
     #   anyio
     #   httpx
@@ -144,11 +144,9 @@ kiwisolver==1.5.1
     # via matplotlib
 limits==5.8.0
     # via slowapi
-llvmlite==0.49.0
-    # via numba
 mako==1.4.3
     # via alembic
-markupsafe==3.0.3
+markupsafe==3.0.4
     # via
     #   flask
     #   jinja2
@@ -162,21 +160,21 @@ mlflow-skinny==3.19.0
     # via mlflow
 mlflow-tracing==3.19.0
     # via mlflow
-multidict==6.9.1
+multidict==7.3.0
     # via
     #   aiohttp
     #   yarl
-narwhals==2.26.0
-    # via altair
-numba==0.67.0
-    # via shap
+narwhals==2.31.0
+    # via
+    #   altair
+    #   plotly
+    #   scikit-learn
 numpy==2.4.6
     # via
     #   -r requirements.txt
     #   contourpy
     #   matplotlib
     #   mlflow
-    #   numba
     #   pandas
     #   pydeck
     #   scikit-learn
@@ -184,7 +182,7 @@ numpy==2.4.6
     #   shap
     #   skops
     #   streamlit
-openpyxl==3.1.0
+openpyxl==3.1.5
     # via -r requirements.txt
 opentelemetry-api==1.46.2
     # via
@@ -235,7 +233,7 @@ opentelemetry-util-http==0.67b2
     # via
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
-packaging==26.3
+packaging==26.4
     # via
     #   altair
     #   limits
@@ -247,19 +245,19 @@ packaging==26.3
     #   shap
     #   skops
     #   streamlit
-pandas==2.0.0
+pandas==3.1.2
     # via
     #   -r requirements.txt
     #   mlflow
     #   shap
     #   streamlit
-pillow==12.3.0
+pillow==13.0.0
     # via
     #   matplotlib
     #   streamlit
-plotly==5.15.0
+plotly==7.3.0
     # via -r requirements.txt
-prettytable==3.18.0
+prettytable==3.19.0
     # via skops
 prometheus-client==0.27.0
     # via -r requirements.txt
@@ -267,7 +265,7 @@ propcache==0.5.4
     # via
     #   aiohttp
     #   yarl
-protobuf==6.33.6
+protobuf==7.37.1
     # via
     #   databricks-sdk
     #   googleapis-common-protos
@@ -275,42 +273,39 @@ protobuf==6.33.6
     #   mlflow-tracing
     #   opentelemetry-proto
     #   streamlit
-pyarrow==25.0.1
+pyarrow==26.0.1
     # via
     #   mlflow
     #   streamlit
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
     # via google-auth
-pycparser==3.0
+pycparser==3.12
     # via cffi
-pydantic==2.13.5
+pydantic==2.14.4
     # via
     #   fastapi
     #   mlflow-skinny
     #   mlflow-tracing
-pydantic-core==2.46.5
+pydantic-core==2.50.5
     # via pydantic
-pydeck==0.9.3
+pydeck==0.9.4
     # via streamlit
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via
-    #   graphene
     #   matplotlib
     #   pandas
-python-dotenv==1.2.3
+python-dotenv==1.2.5
     # via mlflow-skinny
-python-multipart==0.0.32
+python-multipart==0.0.37
     # via
     #   -r requirements.txt
     #   mlflow-skinny
     #   streamlit
-pytz==2026.3.post1
-    # via pandas
-pyyaml==6.0.3
+pyyaml==6.0.5
     # via mlflow-skinny
 referencing==0.37.0
     # via
@@ -322,54 +317,50 @@ requests==2.34.2
     #   docker
     #   mlflow-skinny
     #   streamlit
-rpds-py==2026.6.3
+rpds-py==2026.12.2
     # via
     #   jsonschema
     #   referencing
-scikit-learn==1.3.0
+scikit-learn==1.10.0
     # via
     #   -r requirements.txt
     #   mlflow
     #   shap
     #   skops
-scipy==1.17.1
+scipy==1.18.1
     # via
     #   mlflow
     #   scikit-learn
     #   shap
     #   skops
-shap==0.45.0
+shap==0.54.1
     # via -r requirements.txt
-six==1.17.0
-    # via python-dateutil
-skops==0.15.0
+skops==0.16.0
     # via mlflow
-slicer==0.0.7
+slicer==0.0.8
     # via shap
-slowapi==0.1.9
+slowapi==0.1.10
     # via -r requirements.txt
 smmap==5.0.3
     # via gitdb
-soupsieve==2.9.2
+soupsieve==4.1.6
     # via beautifulsoup4
-sqlalchemy==2.0.54
+sqlalchemy==2.1.10
     # via
     #   alembic
     #   mlflow
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via mlflow-skinny
-starlette==1.6.0
+starlette==1.11.2
     # via
     #   fastapi
     #   mlflow-skinny
     #   streamlit
-streamlit==1.66.1
+streamlit==1.69.0
     # via -r requirements.txt
-tenacity==9.2.1
-    # via plotly
-threadpoolctl==3.7.0
+threadpoolctl==3.8.0
     # via scikit-learn
-tqdm==4.70.1
+tqdm==4.70.2
     # via shap
 typing-extensions==4.16.0
     # via
@@ -378,6 +369,7 @@ typing-extensions==4.16.0
     #   alembic
     #   altair
     #   anyio
+    #   beautifulsoup4
     #   fastapi
     #   graphene
     #   grpcio
@@ -394,33 +386,33 @@ typing-extensions==4.16.0
     #   starlette
     #   streamlit
     #   typing-inspection
-typing-inspection==0.4.4
+typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
-tzdata==2026.4
-    # via pandas
-urllib3==2.8.0
+tzdata==2026.6
+    # via python-dateutil
+urllib3==2.8.1
     # via
     #   databricks-sdk
     #   docker
     #   requests
-uvicorn==0.54.0
+uvicorn==0.58.0
     # via
     #   -r requirements.txt
     #   mlflow-skinny
     #   streamlit
-watchdog==6.0.0
+watchdog==7.1.1
     # via streamlit
-wcwidth==0.8.4
+wcwidth==0.9.7
     # via prettytable
-websockets==16.1.1
+websockets==17.4
     # via streamlit
-werkzeug==3.1.8
+werkzeug==3.1.9
     # via
     #   flask
     #   flask-cors
-wrapt==2.4.1
+wrapt==2.5.2
     # via
     #   deprecated
     #   opentelemetry-instrumentation
